@@ -27,12 +27,12 @@ FReader does not require an account, and it does not upload your files. You can 
 Here’s a short desktop walkthrough:
 
 <!-- Place videos/plain/freader-desktop-plain.mp4 in your site's public media folder and update the src path below if needed. -->
-<video src="/media/freader-desktop.mp4" controls playsinline class="w-full rounded-lg border"></video>
+<video src="/media/freader-desktop.mp4"  width="1280" height="720" controls playsinline class="w-full rounded-lg border"></video>
 
 And here’s FReader on Android:
 
 <!-- Place videos/plain/freader-android-plain.mp4 in your site's public media folder and update the src path below if needed. -->
-<video src="/media/freader-android.mp4" controls playsinline class="w-full rounded-lg border"></video>
+<video src="/media/freader-android.mp4"  width="720" height="1280" controls playsinline class="w-full rounded-lg border"></video>
 
 ## Try FReader
 

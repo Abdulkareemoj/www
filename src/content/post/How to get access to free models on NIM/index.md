@@ -28,7 +28,7 @@ This guide shows how to get an API key, add NVIDIA NIM to VS Code, and start usi
 
 ![NVIDIA Build API Keys page with no keys yet](./nvidia-dashboard.png)
 
-![Generated NVIDIA API key](./nvida-apikey.png)
+![Generated NVIDIA API key](./nvidia-apikey.png)
 
 Don't share the key or commit it to source control.
 
